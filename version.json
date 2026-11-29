@@ -1,0 +1,14 @@
+{
+  "version": "13.0",
+  "tg_link": "https://t.me/viploader",
+
+  "games": {
+    "com.pubg.imobile": {
+      "java_menu": true,
+    },
+
+    "com.krafton.bgmilite": {
+      "java_menu": true,
+    }
+  }
+}
