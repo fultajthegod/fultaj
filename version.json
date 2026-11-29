@@ -7,7 +7,7 @@
       "java_menu": true
     },
     "com.krafton.bgmilite": {
-      "java_menu": true
+      "java_menu": false
     }
   }
 }
